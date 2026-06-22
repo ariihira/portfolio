@@ -8,17 +8,16 @@
 </head>
 <body>
 
-    <!-- Header / Navigation -->
     <header class="navbar">
         <div class="logo">myraa<span>.dev</span></div>
         <nav>
             <a href="#about">About me</a>
+            <a href="#portfolio">Portfolio</a>
             <a href="#interests">Interests</a>
             <a href="#contact">Contact</a>
         </nav>
     </header>
 
-    <!-- Hero Section -->
     <section id="hero" class="hero-section">
         <div class="hero-content">
             <h1>Hello, my name is <span class="highlight">Ammyrah</span></h1>
@@ -31,16 +30,49 @@
         </div>
     </section>
 
-    <!-- About Me Section -->
     <section id="about" class="container">
         <h2>About Me</h2>
         <div class="about-text">
             <p>My journey into computer science started when I was still in middle school, learning about html. After studying the foundations at university, I realized I enjoy the practical, creative side of software engineering the most.</p>
+            <p>I thrive on turning structural chaos into clean, beautiful data architectures. Whether it's building tools to catalog sprawling media entities across multiple categories or migrating local relational apps into standalone, zero-maintenance cloud deployments, I love making complex data feel straightforward and intuitive.</p>
             <p>When I am not looking at a code editor, you can usually find me in the kitchen cooking and baking or exploring the wonders of a bookstore.</p>
         </div>
     </section>
 
-    <!-- Interests Section -->
+    <section id="portfolio" class="container">
+        <h2>Featured Projects</h2>
+        
+        <div class="about-text" style="margin-bottom: 40px;">
+            <p style="font-size: 1.2rem; font-weight: 600; color: var(--primary-color); margin-bottom: 8px;">The Myrtrack Project Ecosystem</p>
+            <p><strong>Myrtrack</strong> was born out of a real-world frustration: tracking an enormous volume of media content across dozens of different K-pop groups/idols, and massive series spanning 10+ seasons. Standard tracking tools fail when media entities overlap across groups and timelines.</p>
+            <p>To solve this, I designed a complex relational database architecture tailored to handle the complicated relationships of K-pop content, cleanly mapping these multi-layered connections. Built as a highly customized internal system, this platform directly reflects my own workflow requirements and is engineered for personal use rather than general public consumption. This is nothing like a normal tracking app. The architecture is split into two sides to cleanly isolate functionality:</p>
+        </div>
+
+        <div class="portfolio-grid">
+            
+            <div class="portfolio-card">
+                <div class="portfolio-tag">Render Cloud</div>
+                <h3>Myrtrack Admin System</h3>
+                <p>The database-management hub built to serve as a private data-entry engine to seamlessly manage, expand, and structure sprawling relational records. This dashboard handles the backend tracking activity, providing direct management access to safely append and update data points.</p>
+                <div class="portfolio-buttons">
+                    <a href="https://myrtrack-adm.onrender.com/" target="_blank" class="btn primary-btn btn-sm">Live Demo</a>
+                    <a href="https://github.com/ariihira/myrtrack-adm" target="_blank" class="btn secondary-btn btn-sm">GitHub</a>
+                </div>
+            </div>
+
+            <div class="portfolio-card">
+                <div class="portfolio-tag">Vercel Serverless</div>
+                <h3>Myrtrack Public Wiki</h3>
+                <p>The front-facing visualization layer that decodes the complex database layout to synthesize massive catalogs. Instead of navigating scattered tables, I can visualize all layers of relational data, cross-group connections, and idol overlaps inside a unified, intuitive page.</p>
+                <div class="portfolio-buttons">
+                    <a href="https://myrtrack.vercel.app" target="_blank" class="btn primary-btn btn-sm">Live Demo</a>
+                    <a href="https://github.com/ariihira/myrtrack" target="_blank" class="btn secondary-btn btn-sm">GitHub</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
     <section id="interests" class="container">
         <h2>Things I Enjoy</h2>
         <div class="interests-grid">
@@ -53,7 +85,6 @@
         </div>
     </section>
 
-    <!-- Contact Section -->
     <section id="contact" class="bg-light contact-section">
         <div class="container">
             <h2>Let's Connect!</h2>
@@ -65,7 +96,6 @@
         </div>
     </section>
 
-    <!-- Footer -->
     <footer>
         <p>&copy; 2026 myraa</p>
     </footer>
