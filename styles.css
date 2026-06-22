@@ -201,6 +201,66 @@ section h2::after {
     font-size: 0.95rem;
 }
 
+/* --- New Portfolio Styles --- */
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+}
+
+.portfolio-card {
+    padding: 30px;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    background-color: var(--bg-white);
+    transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+}
+
+.portfolio-card:hover {
+    border-color: var(--primary-color);
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(99, 102, 241, 0.05);
+}
+
+.portfolio-tag {
+    align-self: flex-start;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--primary-color);
+    background-color: rgba(99, 102, 241, 0.08);
+    padding: 4px 10px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.portfolio-card h3 {
+    margin-bottom: 12px;
+    font-size: 1.3rem;
+    color: var(--text-color);
+}
+
+.portfolio-card p {
+    color: #475569;
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+    flex-grow: 1;
+}
+
+.portfolio-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.btn-sm {
+    padding: 8px 16px;
+    font-size: 0.85rem;
+    border-radius: 6px;
+}
+
 /* --- Interests Section --- */
 .interests-grid {
     display: flex;
@@ -271,5 +331,8 @@ footer {
     }
     .container {
         padding: 60px 20px;
+    }
+    .portfolio-grid {
+        grid-template-columns: 1fr;
     }
 }
